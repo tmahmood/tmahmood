@@ -4,9 +4,9 @@
   "account_id": 34904,
   "range": {
     "from": "2008-01-01",
-    "to": "2026-11-22"
+    "to": "2026-11-29"
   },
-  "observed_on": "2026-11-22",
+  "observed_on": "2026-11-29",
   "collected_with": "gitbonsai 0.4.0",
   "language_colors": {
     "C": "#555555",
@@ -7322,6 +7322,20 @@
       "date": "2026-11-20",
       "total": 3,
       "by_language": {}
+    },
+    {
+      "date": "2026-11-24",
+      "total": 3,
+      "by_language": {
+        "Rust": 3
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "total": 3,
+      "by_language": {
+        "JavaScript": 3
+      }
     }
   ],
   "truncated_windows": [],
