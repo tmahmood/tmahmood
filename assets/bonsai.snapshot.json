@@ -4,9 +4,9 @@
   "account_id": 34904,
   "range": {
     "from": "2008-01-01",
-    "to": "2026-11-29"
+    "to": "2026-12-14"
   },
-  "observed_on": "2026-11-29",
+  "observed_on": "2026-12-14",
   "collected_with": "gitbonsai 0.4.0",
   "language_colors": {
     "C": "#555555",
@@ -7217,7 +7217,7 @@
       "date": "2026-10-24",
       "total": 5,
       "by_language": {},
-      "private": 5
+      "private": 4
     },
     {
       "date": "2026-10-27",
@@ -7266,7 +7266,7 @@
       "date": "2026-11-08",
       "total": 7,
       "by_language": {},
-      "private": 7
+      "private": 6
     },
     {
       "date": "2026-11-09",
@@ -7304,7 +7304,7 @@
       "date": "2026-11-16",
       "total": 4,
       "by_language": {},
-      "private": 4
+      "private": 3
     },
     {
       "date": "2026-11-18",
@@ -7321,7 +7321,8 @@
     {
       "date": "2026-11-20",
       "total": 3,
-      "by_language": {}
+      "by_language": {},
+      "private": 3
     },
     {
       "date": "2026-11-24",
@@ -7336,6 +7337,48 @@
       "by_language": {
         "JavaScript": 3
       }
+    },
+    {
+      "date": "2026-12-01",
+      "total": 1,
+      "by_language": {},
+      "private": 1
+    },
+    {
+      "date": "2026-12-02",
+      "total": 2,
+      "by_language": {},
+      "private": 2
+    },
+    {
+      "date": "2026-12-04",
+      "total": 1,
+      "by_language": {},
+      "private": 1
+    },
+    {
+      "date": "2026-12-06",
+      "total": 2,
+      "by_language": {},
+      "private": 2
+    },
+    {
+      "date": "2026-12-07",
+      "total": 1,
+      "by_language": {},
+      "private": 1
+    },
+    {
+      "date": "2026-12-09",
+      "total": 1,
+      "by_language": {},
+      "private": 1
+    },
+    {
+      "date": "2026-12-14",
+      "total": 3,
+      "by_language": {},
+      "private": 3
     }
   ],
   "truncated_windows": [],
